@@ -1,8 +1,15 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "com.smashnrise.arinhero",
-        "sha256_cert_fingerprints": ["A7:4E:0E:3A:84:B6:24:A4:E7:A0:DB:D9:D3:25:D1:DA:7B:E1:5E:E3:93:09:46:7C:DD:45:AA:24:29:99:88:C5"]
-      }
-    }]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.smashnrise.arinhero",
+      "sha256_cert_fingerprints": [
+        "A7:4E:0E:3A:84:B6:24:A4:E7:A0:DB:D9:D3:25:D1:DA:7B:E1:5E:E3:93:09:46:7C:DD:45:AA:24:29:99:88:C5",
+        "80:51:4D:56:51:47:69:D9:21:C5:64:58:8F:4E:15:2C:B8:CB:07:AF:43:AE:6C:5E:E8:FC:43:41:CC:41:EB:7A"
+      ]
+    }
+  }
+]
