@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.smashnrise.arinhero",
+        "sha256_cert_fingerprints": ["A7:4E:0E:3A:84:B6:24:A4:E7:A0:DB:D9:D3:25:D1:DA:7B:E1:5E:E3:93:09:46:7C:DD:45:AA:24:29:99:88:C5"]
+      }
+    }]
